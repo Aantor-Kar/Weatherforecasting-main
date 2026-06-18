@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="top-section">
+            <div>
+                <h1>Weather Dashboard</h1>
+                <p class="subtitle">Real-time weather updates</p>
+            </div>
+        </div>
+
+        <div class="search-section">
+            <input
+                type="text"
+                id="city-input"
+                placeholder="Enter city name..."
+            >
+            <button id="get-weather-btn">
+                Search
+            </button>
+        </div>
+
+        <div id="weather-info" class="hidden">
+
+            <div class="weather-main">
+
+                <div class="left-side">
+                    <img id="weather-icon" src="" alt="Weather Icon">
+
+                    <div>
+                        <h2 id="city-name"></h2>
+                        <h3 id="temperature"></h3>
+                        <p id="description"></p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="weather-grid">
+
+                <div class="card">
+                    <h4>Humidity</h4>
+                    <p id="humidity">--</p>
+                </div>
+
+                <div class="card">
+                    <h4>Wind Speed</h4>
+                    <p id="wind">--</p>
+                </div>
+
+                <div class="card">
+                    <h4>Feels Like</h4>
+                    <p id="feels-like">--</p>
+                </div>
+
+                <div class="card">
+                    <h4>Pressure</h4>
+                    <p id="pressure">--</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <p id="error-message" class="hidden"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
